@@ -1,0 +1,8 @@
+[package]
+name = "rust_crypto"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+getrandom = "0.4.3"
+primitive-types = "0.14.0"
