@@ -3,6 +3,13 @@ use std::{
     marker::PhantomData,
 };
 
+///
+/// THIS FILE WAS GENERATED USING AI
+/// After trying my own versions of this multiple times, lifetimes proved a bit too hard to handle in the beginning,
+/// So I chose gen AI that I could audit and learn from easily over importing an existing crate for a zerocopy implementation.
+/// 
+
+
 /// Integer types supported by ChunkView.
 ///
 /// Values are always interpreted as little-endian, regardless of
